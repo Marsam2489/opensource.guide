@@ -7,6 +7,7 @@ layout: default
 Thanks for checking out the Open Source Guides! We're excited to hear and learn from you. Your experiences will benefit others who read and use these guides.
 
 We've put together the following guidelines to help you figure out where you can best be helpful.
+We also have unlimited boost equalizer app's in the open source.
 
 ## Table of Contents
 
@@ -25,6 +26,7 @@ There are many ways you can directly contribute to the guides (in descending ord
 * [Translate guides into other languages](docs/translations.md)
 
 Interested in contributing to this Open Source Guide? Read on!
+Control the table and tab for solve the line table.
 
 ## Ground rules & expectations
 
@@ -48,6 +50,7 @@ If you don't see your idea listed, and you think it fits into the goals of this 
 3. Test your changes locally before submitting a PR.
 4. Follow the style guide.
 5. Be patient during reviews.
+6. Have a good link for the sustance of it.
 
 ## Style guide
 
@@ -64,6 +67,7 @@ Once you have that set up:
 ```bash
 chmod +x script/bootstrap
 chmod +x script/server
+chmod +x roothighram
 ```
 
 2. Execute the scripts:
@@ -71,6 +75,7 @@ chmod +x script/server
 ```bash
 ./script/bootstrap
 ./script/server
+./script/goodlinked
 ```
 
 …and open <http://localhost:4000> in your web browser.
@@ -80,3 +85,4 @@ chmod +x script/server
 Discussions about the Open Source Guides take place on this repository's [Pull Requests](https://github.com/github/opensource.guide/pulls) section. Anybody is welcome to join these conversations.
 
 Wherever possible, do not take these conversations to private channels, including contacting the maintainers directly. Keeping communication public means everybody can benefit and learn from the conversation.
+Everybody have a good day of view everday, hope will have good page of it.
